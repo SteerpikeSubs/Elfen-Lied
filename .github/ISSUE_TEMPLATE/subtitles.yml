@@ -1,0 +1,49 @@
+name: Subtitle feedback / Замечание по субтитрам
+description: Report a translation, timing, or display issue in Elfen Lied. Можно писать по-русски.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reports are public. Keep spoilers out of the title and leave out personal details.
+
+        Замечание увидят все. Не указывай личные данные и не выноси спойлеры в заголовок.
+  - type: dropdown
+    id: language
+    attributes:
+      label: Subtitle language / Язык субтитров
+      options:
+        - English
+        - Русский
+        - 日本語
+        - Several languages / Несколько языков
+    validations:
+      required: true
+  - type: input
+    id: scene
+    attributes:
+      label: Episode and timestamp / Серия и таймкод
+      description: |
+        A rough time or a short scene description is fine. For a recurring issue, one example is enough.
+        Можно указать примерное время или описать сцену. Если ошибка повторяется, хватит одного примера.
+      placeholder: "OVA 10.5 · 00:08:42"
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: What did you notice? / Что стоит исправить?
+      description: |
+        Quote the line or describe the problem. A suggested fix is welcome but optional.
+        Приведи реплику или опиши проблему. Если есть вариант исправления, добавь его.
+    validations:
+      required: true
+  - type: input
+    id: release
+    attributes:
+      label: Subtitle version or filename / Версия или имя файла субтитров
+      description: If known. Если помнишь.
+  - type: input
+    id: playback
+    attributes:
+      label: Video edition and player / Версия видео и плеер
+      description: Helpful for sync or display issues. Поможет проверить рассинхрон или ошибки оформления.
