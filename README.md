@@ -7,6 +7,12 @@
 | **Kawaiika-Raws** · 1080p | [**English ZIP**](https://github.com/SteerpikeSubs/Elfen-Lied/releases/latest/download/Elfen-Lied-EN.zip) | [**Русский ZIP**](https://github.com/SteerpikeSubs/Elfen-Lied/releases/latest/download/Elfen-Lied-RU.zip) |
 | **anime4life.** · 1080p Dual Audio | [**English ZIP**](https://github.com/SteerpikeSubs/Elfen-Lied/releases/latest/download/Elfen-Lied-anime4life-EN.zip) | [**Русский ZIP**](https://github.com/SteerpikeSubs/Elfen-Lied/releases/latest/download/Elfen-Lied-anime4life-RU.zip) |
 
+[**Before & after · Сравнить кадры на slow.pics**](https://slow.pics/c/zKpbao5W)
+
+Switch between the original, English and Russian in 10 scenes from episodes 1–5. Look for Kisaragi’s handwritten notes, the umbrella handle and the festival stalls.
+
+В десяти сценах из серий 1–5 можно переключаться между оригиналом и двумя переводами. Посмотри на записки для Кисараги, ручку зонта и вывески на празднике.
+
 **日本語 · Jimaku**　[01–13](https://jimaku.cc/entry/382) · [OVA 10.5](https://jimaku.cc/entry/8346)
 
 [Release history · Все версии](https://github.com/SteerpikeSubs/Elfen-Lied/releases) · [Report a problem · Сообщить об ошибке](https://github.com/SteerpikeSubs/Elfen-Lied/issues/new?template=subtitles.yml)
